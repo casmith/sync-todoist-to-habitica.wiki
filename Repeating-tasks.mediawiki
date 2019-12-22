@@ -24,6 +24,30 @@ How should repeating tasks sync from todoist to habitica?
 |-
 |every tuesday
 |weekly, every 1, [tue]
+|-
+|monthly
+|
+|-
+|every month
+|
+|-
+|every other month
+|
+|-
+|every n months
+|
+|-
+|yearly
+|
+|-
+|every year
+|
+|-
+|every other year
+|
+|-
+|every n years
+|
 |}
 
 Special Cases:
