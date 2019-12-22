@@ -1,0 +1,31 @@
+How should repeating tasks sync from todoist to habitica?
+
+{|
+|Todoist
+|Habitica
+|-
+|daily
+|daily, every 1
+|-
+|every day
+|daily, every 1
+|-
+|every 1 day
+|daily, every 1
+|-
+|every other day
+|daily, every 2
+|-
+|weekly
+|weekly, every 1
+|-
+|every week
+|weekly, every 1
+|-
+|every tuesday
+|weekly, every 1, [tue]
+|}
+
+Questions:
+* Todoist task, every tuesday, completed early. How should it be scored on Habitica? 
+** If no special handling, user will complete task (e.g., monday) and get some points for it, but them be penalized on tuesday for not completing it
