@@ -26,6 +26,6 @@ How should repeating tasks sync from todoist to habitica?
 |weekly, every 1, [tue]
 |}
 
-Questions:
+Special Cases:
 * Todoist task, every tuesday, completed early. How should it be scored on Habitica? 
 ** If no special handling, user will complete task (e.g., monday) and get some points for it, but them be penalized on tuesday for not completing it
